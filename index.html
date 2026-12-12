@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quantum Tunneling Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Quantum Tunneling Simulator</h1>
+      <p>Real-time 1D Time-Dependent Schrödinger Equation solver</p>
+    </header>
+
+    <div class="canvas-wrapper">
+      <canvas id="simCanvas" width="900" height="380"></canvas>
+      <div class="stats">
+        <span>Reflection (R): <strong id="reflVal">100.0%</strong></span>
+        <span>Transmission (T): <strong id="transVal">0.0%</strong></span>
+      </div>
+    </div>
+
+    <section class="controls">
+      <label>
+        Particle Energy (E): <span id="energyLabel">0.12</span>
+        <input type="range" id="energySlider" min="0.04" max="0.25" step="0.01" value="0.12" />
+      </label>
+
+      <label>
+        Barrier Height (V₀): <span id="heightLabel">0.14</span>
+        <input type="range" id="heightSlider" min="0.00" max="0.30" step="0.01" value="0.14" />
+      </label>
+
+      <label>
+        Barrier Width: <span id="widthLabel">16</span>
+        <input type="range" id="widthSlider" min="4" max="50" step="2" value="16" />
+      </label>
+
+      <div class="buttons">
+        <button id="resetBtn">Reset Wavepacket</button>
+        <button id="pauseBtn">Pause</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="sim.js"></script>
+</body>
+</html>
